@@ -1,6 +1,6 @@
 {
-  "name": "からだ天気",
-  "short_name": "からだ天気",
+  "name": "自分天気",
+  "short_name": "自分天気",
   "description": "気圧の変化・前日との気温差・体感温度をまとめて見る天気アプリ",
   "lang": "ja",
   "start_url": "./",

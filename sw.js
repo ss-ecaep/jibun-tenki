@@ -1,6 +1,6 @@
-// からだ天気 service worker
+// 自分天気 service worker
 // アプリ本体はキャッシュ優先、気象データは通信優先（圏外のときは最後に取れたデータを返す）
-const SHELL = 'karada-shell-v1';
+const SHELL = 'karada-shell-v2';
 const DATA = 'karada-data-v1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
